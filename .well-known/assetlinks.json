@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "uz.mahlishka.rustili",
+        "sha256_cert_fingerprints": ["E1:B5:1A:73:2A:3F:1F:4F:3C:59:F4:98:C1:A7:D2:0F:74:59:FA:17:13:FB:77:CA:2F:FF:F6:79:FB:0B:C1:01"]
+      }
+    }]
